@@ -1,0 +1,76 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #06ceec; /* egen egenskap for bakgrunnsfarge */
+
+  background-image: url("https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"),
+    url("poke.jpg");
+
+  background-repeat: no-repeat, no-repeat;
+  background-position: center center, center center;
+  background-attachment: fixed, fixed;
+
+  background-size: 600px auto, cover;
+  padding: 20px;
+  text-align: center;
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+
+h1 {
+  color: #ff0000;
+  text-shadow: 1px 1px 2px #000;
+  font-size: 2.5rem;
+}
+
+#search-form {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 8px;
+  width: 200px;
+  border-radius: 20px;
+}
+
+button {
+  padding: 8px 12px;
+
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.pokemon-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.pokemon-card {
+  background: rgba(255, 255, 255, 0.929);
+  border: 1px solid #ff0000;
+  border-radius: 8px;
+  padding: 10px;
+  width: 150px;
+  text-transform: capitalize;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.pokemon-card:hover {
+  transform: scale(1.05);
+}
+
+.pokemon-details {
+  margin-top: 20px;
+  background: #e9e7e6e9;
+  padding: 20px;
+  border-radius: 8px;
+  border: 3px solid #f00202;
+  display: inline-block;
+  text-transform: capitalize;
+}
+
+.pokemon-details img {
+  max-width: 150px;
+}
