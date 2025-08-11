@@ -4,7 +4,7 @@ const searchForm = document.getElementById("search-form");
 const searchInput = document.getElementById("search-input");
 
 // Hent liste med Pokemon
-async function getPokemonList(limit = 10) {
+async function getPokemonList(limit = 100) {
   try {
     const response = await fetch(
       `https://pokeapi.co/api/v2/pokemon?limit=${limit}`
